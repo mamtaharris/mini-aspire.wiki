@@ -1,5 +1,3 @@
-## Welcome to the mini-aspire wiki!
-
 ### Login
 * Generates a jwt token that is valid for 2 hours 
 * The login role can either be of USER or ADMIN. 
